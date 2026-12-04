@@ -22,3 +22,4 @@ KPMG Virtual Internship: Completed data quality assessment, data insights, and p
 Udemy & Aptech Projects: Developed responsive applications featuring custom navigation, UI/UX enhancements, and Web APIs.
 
 SQL Server Curriculum Creator & Tutor: Designed a structured 15-day intensive SQL curriculum from scratch. Guided peers from SoloLearn beginner and intermediate certifications to advanced database management, personally creating all daily notes, practical classworks, and assignments covering complex joins, aggregations, and database normalization.
+([SQL Teaching Materials](https://github.com/Xen-Mobolaji-Xoxo/SQL-Teaching-Materials))
