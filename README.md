@@ -1,5 +1,5 @@
 Hi there! 👋
-Aspiring Software Developer passionate about mastering C# and .NET development.
+I am an Aspiring Software Developer passionate about mastering C# and .NET development.
 🚀 About Me
 I am a driven problem solver currently expanding my technical toolkit at Aptech. My journey covers essential full stack fundamentals, including Web API development, UI/UX design, and graphic design, alongside leadership in data analytics.
 
